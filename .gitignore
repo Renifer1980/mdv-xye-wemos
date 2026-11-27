@@ -1,0 +1,40 @@
+# Local credentials — never commit
+secrets.h
+**/secrets.h
+
+# Build artifacts
+build/
+dist/
+out/
+.pio/
+.pioenvs/
+.vscode/
+.idea/
+*.elf
+*.bin
+*.map
+*.hex
+*.o
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

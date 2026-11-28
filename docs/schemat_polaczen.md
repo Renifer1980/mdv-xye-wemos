@@ -10,7 +10,7 @@ Grafika: [`schemat_polaczen.svg`](schemat_polaczen.svg) · [`schemat_polaczen.pn
 
 ```mermaid
 flowchart LR
-  V12["12 V z jednostki wewnętrznej<br/>osobno od CN3"]
+  V12["CN40 «TO WIRE CONTROLLER» (A B E V)<br/>V = +12 V, E = masa"]
   POL["Pololu D24V6F5<br/>12 V → 5 V<br/>SHDN zwarty z VIN"]
   V12 -->|"12 V"| POL
 
@@ -71,7 +71,8 @@ flowchart LR
 
 | Źródło | Pin | Cel | Pin | Sygnał |
 | --- | --- | --- | --- | --- |
-| Jednostka wewnętrzna MDV | 12 V *(nie z CN3)* | Pololu D24V6F5 | VIN | 12 V |
+| CN40 «TO WIRE CONTROLLER» | V | Pololu D24V6F5 | VIN | +12 V |
+| CN40 «TO WIRE CONTROLLER» | E | masa wspólna | GND | GND zasilania |
 | Pololu D24V6F5 | SHDN | Pololu D24V6F5 | VIN | zworka (SHDN zwarty z VIN) |
 | Pololu D24V6F5 | VOUT | Wemos D1 mini | 5V | 5 V |
 | Pololu D24V6F5 | GND | masa wspólna | GND | GND |
@@ -85,7 +86,7 @@ flowchart LR
 | Moduł MAX485 | B | CN3 XYE | Y | RS-485 B |
 | Moduł MAX485 / masa wspólna | GND | CN3 XYE | E | masa sygnałowa *(obowiązkowa)* |
 
-Na zaciskach X, Y i E nie ma zasilania. Terminator 120 Ω na module MAX485 nie jest używany.
+Na zaciskach X, Y i E złącza CN3 nie ma zasilania; 12 V bierzemy z pinów V (+12 V) i E (masa) złącza CN40 «TO WIRE CONTROLLER». Piny A i B złącza CN40 zostają niepodłączone. Terminator 120 Ω na module MAX485 nie jest używany.
 
 ### Uwagi montażowe
 

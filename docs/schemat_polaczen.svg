@@ -123,8 +123,8 @@
 <rect x="484" y="798" width="272" height="42" rx="6" fill="#FFF8E1" stroke="#E6D59A" stroke-width="1"/>
 <text x="620.0" y="814" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#6D4C00" text-anchor="middle"><tspan x="620.0" dy="0">Terminator 120 Ω</tspan><tspan x="620.0" dy="16">nieużywany</tspan></text>
 <rect x="926" y="214" width="618" height="100" rx="8" fill="#FDECEC" stroke="#F0C4C4" stroke-width="1"/>
-<text x="1060" y="222" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B71C1C" text-anchor="start">ZASILANIE 12 V  (nie z CN3)</text>
-<text x="1060" y="244" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#5D2121" text-anchor="start"><tspan x="1060" dy="0">Pobrane z jednostki wewnętrznej.</tspan><tspan x="1060" dy="18">Na zaciskach X, Y, E nie ma zasilania.</tspan></text>
+<text x="1060" y="222" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B71C1C" text-anchor="start">ZASILANIE 12 V  ze złącza CN40 «TO WIRE CONTROLLER»</text>
+<text x="1060" y="244" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#5D2121" text-anchor="start"><tspan x="1060" dy="0">Piny A B E V: V = +12 V, E = masa (A, B wolne).</tspan><tspan x="1060" dy="18">Na zaciskach X, Y, E złącza CN3 nie ma zasilania.</tspan></text>
 <text x="932" y="236" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#B71C1C" text-anchor="start">12 V</text>
 <rect x="926" y="390" width="618" height="350" rx="8" fill="#FFFFFF" stroke="#D9D1C9" stroke-width="1.2"/>
 <text x="942" y="416" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#3E2F27" text-anchor="start">Złącze CN3  «XYE (CCM RS-485)»</text>
@@ -245,7 +245,7 @@
 <line x1="1120" y1="930" x2="1168" y2="930" stroke="#B71C1C" stroke-width="3.6" stroke-linecap="round"/>
 <circle cx="1120" cy="930" r="4" fill="#B71C1C" stroke="none" stroke-width="1"/>
 <circle cx="1168" cy="930" r="4" fill="#B71C1C" stroke="none" stroke-width="1"/>
-<text x="1184" y="935" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">12 V  —  zasilanie z jednostki</text>
+<text x="1184" y="935" font-family="Liberation Sans, DejaVu Sans, Noto Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#1A1A1A" text-anchor="start">12 V  —  zasilanie z CN40 (V, E)</text>
 <line x1="1120" y1="958" x2="1168" y2="958" stroke="#D32F2F" stroke-width="3.6" stroke-linecap="round"/>
 <circle cx="1120" cy="958" r="4" fill="#D32F2F" stroke="none" stroke-width="1"/>
 <circle cx="1168" cy="958" r="4" fill="#D32F2F" stroke="none" stroke-width="1"/>

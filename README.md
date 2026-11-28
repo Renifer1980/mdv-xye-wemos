@@ -8,7 +8,7 @@ Ten opis jest po polsku.
 
 Interfejs między kasetą **MDV MCA3-18HRFN1-QRDA** a brokerem MQTT. Szkic Arduino na Wemosie D1 mini (ESP8266) odpytuje i steruje jednostką po magistrali **Midea XYE** (to nie jest Modbus) ze złącza **CN3** oznaczonego jako XYE / CCM RS-485.
 
-Zweryfikowana konfiguracja sprzętowa: Wemos D1 mini + transceiver MAX485 na pinach RX/TX, sterowanie kierunkiem na D1, zasilanie 12 V z jednostki wewnętrznej przez przetwornicę 5 V. D8 pozostaje wolny.
+Zweryfikowana konfiguracja sprzętowa: Wemos D1 mini + transceiver MAX485 na pinach RX/TX, sterowanie kierunkiem na D1, zasilanie 12 V ze złącza CN40 jednostki wewnętrznej (piny V i E) przez przetwornicę 5 V. D8 pozostaje wolny.
 
 ## Lista sprzętu
 
@@ -16,7 +16,7 @@ Zweryfikowana konfiguracja sprzętowa: Wemos D1 mini + transceiver MAX485 na pin
 - Wemos D1 mini (ESP8266)
 - Moduł transceivera MAX485
 - Przetwornica Pololu D24V6F5 (12 V → 5 V), zworka SHDN zwarta z VIN
-- Zasilanie 12 V z jednostki wewnętrznej — **osobno od CN3** (na zaciskach X, Y i E nie ma zasilania)
+- Zasilanie 12 V ze złącza **CN40 «TO WIRE CONTROLLER»** (piny A, B, E, V): **V = +12 V, E = masa**; piny A i B niepodłączone. Na zaciskach X, Y i E złącza CN3 nie ma zasilania.
 
 ## Połączenia
 
@@ -26,7 +26,8 @@ Szczegółowy opis i diagram Mermaid: [`docs/schemat_polaczen.md`](docs/schemat_
 
 | Źródło | Pin | Cel | Pin | Sygnał |
 | --- | --- | --- | --- | --- |
-| Jednostka wewnętrzna MDV | 12 V *(nie z CN3)* | Pololu D24V6F5 | VIN | 12 V |
+| CN40 «TO WIRE CONTROLLER» | V | Pololu D24V6F5 | VIN | +12 V |
+| CN40 «TO WIRE CONTROLLER» | E | masa wspólna | GND | GND zasilania |
 | Pololu D24V6F5 | SHDN | Pololu D24V6F5 | VIN | zworka (SHDN zwarty z VIN) |
 | Pololu D24V6F5 | VOUT | Wemos D1 mini | 5V | 5 V |
 | Pololu D24V6F5 | GND | masa wspólna | GND | GND |
